@@ -6,7 +6,7 @@ from aiogram import Bot, Dispatcher, F
 from aiogram.filters import Command
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
-TOKEN = os.getenv("BOT_TOKEN", "9168448392:AAEdfQVlI2k1ZSUX-uDltQjYQWoY7PHuH6I")
+TOKEN = os.getenv("BOT_TOKEN", "BOT_TOKEN")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "6638140542"))  # ваш ID, узнать: команда /id
 
 # Премиум-эмодзи работают, если у владельца бота есть Telegram Premium. Нет Premium: False
