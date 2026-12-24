@@ -6,8 +6,8 @@ from aiogram import Bot, Dispatcher, F
 from aiogram.filters import Command
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
-TOKEN = os.getenv("BOT_TOKEN", "ВСТАВЬТЕ_ТОКЕН")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))  # ваш ID, узнать: команда /id
+TOKEN = os.getenv("BOT_TOKEN", "9168448392:AAEdfQVlI2k1ZSUX-uDltQjYQWoY7PHuH6I")
+ADMIN_ID = int(os.getenv("ADMIN_ID", "6638140542"))  # ваш ID, узнать: команда /id
 
 LINE = "🔥─────── ⊹⊱•••《 ✮ 》•••⊰⊹ ───────🔥"
 CARRY = "Вынос: 🤍🤍кк\nПреимущества: "
